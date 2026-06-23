@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bilibili Downloader</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header>
+      <h1>Bilibili Downloader</h1>
+      <button id="refresh" type="button" title="Refresh">Refresh</button>
+    </header>
+    <main>
+      <section id="status" role="status">Reading current page...</section>
+      <section id="video" hidden>
+        <h2 id="title"></h2>
+        <div id="meta"></div>
+      </section>
+      <section id="streams"></section>
+      <section id="unavailable"></section>
+      <section id="dash-notice" hidden>
+        <div id="dash-notice-text" class="hint"></div>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
